@@ -1,0 +1,28 @@
+{
+  "name": "genericbounties",
+  "version": "1.0.0",
+  "description": "Reward Multiplier Math Function",
+  "main": "index.js",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HuiNeng6/GenericBounties.git"
+  },
+  "keywords": [],
+  "author": "HuiNeng6",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/HuiNeng6/GenericBounties/issues"
+  },
+  "homepage": "https://github.com/HuiNeng6/GenericBounties#readme",
+  "devDependencies": {
+    "hardhat": "^2.22.0",
+    "@nomicfoundation/hardhat-ethers": "^3.0.0",
+    "@nomicfoundation/hardhat-chai-matchers": "^2.0.0",
+    "chai": "^4.3.0",
+    "ethers": "^6.4.0"
+  }
+}
